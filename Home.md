@@ -11,6 +11,10 @@ We have decided to create an android mobile application that helps empower the l
 
 ## Use Case
 In this section we analyze the actors use of the system.
+* View List of Games
+* Select Game
+* Access Current Lottery Website Document Object Model
+* Manage Lottery Website Document Object Model
+* View Unclaimed Instant Tickets
 
-![](https://lucid.app/lucidspark/ea12517a-ab49-4820-b750-e0dcf3629c1f/edit#)
 
