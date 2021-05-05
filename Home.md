@@ -12,3 +12,5 @@ We have decided to create an android mobile application that helps empower the l
 ## Use Case
 In this section we analyze the actors use of the system.
 
+![](https://lucid.app/lucidspark/ea12517a-ab49-4820-b750-e0dcf3629c1f/edit#)
+
