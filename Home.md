@@ -21,3 +21,5 @@ In this section we analyze the actors use of the system.
 
 ## Domain Model (High Level Software Design)
 
+![domain model](https://github.com/michaeladionglay/Lottery/blob/main/lottery-domain-model-v1.png)
+
