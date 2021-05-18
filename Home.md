@@ -9,10 +9,14 @@ We have decided to create an android mobile application that helps empower the l
 * Filtering information 
 * Managing Information from External Lottery Website
 
-## Use Case
+## Use Cases
 In this section we analyze the actors use of the system.
 ### * View List of Games
+Extract the game list information from downstream data sources.
+
 ### * Select Game
+Use defines the lottery game they which to inquire game winning status.
+
 ### * Access Current Lottery Website Document Object Model
 ### * Manage Lottery Website Document Object Model
 ### * View Unclaimed Instant Tickets
