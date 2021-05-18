@@ -9,8 +9,6 @@ We have decided to create an android mobile application that helps empower the l
 * Filtering information 
 * Managing Information from External Lottery Website
 
-![use cases](https://github.com/michaeladionglay/Lottery/blob/main/Lottery-Helper-Use-Case-v1.png)
-
 ## Use Case
 In this section we analyze the actors use of the system.
 * View List of Games
@@ -19,4 +17,7 @@ In this section we analyze the actors use of the system.
 * Manage Lottery Website Document Object Model
 * View Unclaimed Instant Tickets
 
+![use cases](https://github.com/michaeladionglay/Lottery/blob/main/Lottery-Helper-Use-Case-v1.png)
+
+## Domain Model (High Level Software Design)
 
