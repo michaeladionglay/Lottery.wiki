@@ -11,15 +11,15 @@ We have decided to create an android mobile application that helps empower the l
 
 ## Use Cases
 In this section we analyze the actors use of the system.
-### * View List of Games
+### View List of Games
 Extract the game list information from downstream data sources.
 
-### * Select Game
+### Select Game
 Use defines the lottery game they which to inquire game winning status.
 
-### * Access Current Lottery Website Document Object Model
-### * Manage Lottery Website Document Object Model
-### * View Unclaimed Instant Tickets
+### Access Current Lottery Website Document Object Model
+### Manage Lottery Website Document Object Model
+### View Unclaimed Instant Tickets
 
 ![use cases](https://github.com/michaeladionglay/Lottery/blob/main/Lottery-Helper-Use-Case-v1.png)
 
