@@ -54,7 +54,9 @@ In this section we analyze the actors use of the system.
 * Allows for Users to have their application behavior and data managed directly on the user's mobile phone.  If the user wishes to clear their data history, they can do it completely from the solution since the data object model is created within the mobile application instance.
 
 ### Light Weight Solution
-* No cloud back office is required to run this application making it light weight and manageable by the user directly.
+* No cloud back office is required to run this application making it light weight and manageable by the user directly.  Data can be completely cleared by the user since the application holds their data directly on the mobile application device app directory.
+
+
 
 
 
