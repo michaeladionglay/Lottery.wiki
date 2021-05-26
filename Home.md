@@ -60,7 +60,5 @@ In this section we analyze the actors use of the system.
 * No cloud back office is required to run this application making it light weight and manageable by the user directly.  Data can be completely cleared by the user since the application holds their data directly on the mobile application device app directory.
 
 
-
-
-
-
+### Transient Data - No Permanent Data
+* Data for the application is transient and in memory and does not get stored on any data store.  The data resides only in memory.
