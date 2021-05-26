@@ -27,6 +27,7 @@ In this section we analyze the actors use of the system.
 #### View Unclaimed Instant Tickets
 * This use case filters out the Unclaimed Instant tickets from the Lottery Website document object model.
 
+### Use Case Diagram
 ![use cases](https://github.com/michaeladionglay/Lottery/blob/main/Lottery-Helper-Use-Case-v1.png)
 
 ## Domain Model (High Level Software Design)
