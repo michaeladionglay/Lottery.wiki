@@ -48,6 +48,6 @@ In this section we analyze the actors use of the system.
 #### Unclaimed Instant Ticket Prizes
 * This is the class that holds the data from the lottery Website.  This class is required for Lottery Website DOM Manager to function.
 
-
+# Quality Attributes of the Solution
 
 
