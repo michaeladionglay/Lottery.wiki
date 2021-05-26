@@ -22,11 +22,32 @@ In this section we analyze the actors use of the system.
 * This use case defines the required, included use cases, required to ensure the data from the lottery website is captured in managed correctly within the mobile application.
 
 #### Manage Lottery Website Document Object Model
+* This use cases screen scrapes the Illinois lottery website: https://www.illinoislottery.com/about-the-games/unpaid-instant-games-prizes.  This screen scrape gives the mobile application a document object model that holds the main data from the lottery website.
+
 #### View Unclaimed Instant Tickets
+* This use case filters out the Unclaimed Instant tickets from the Lottery Website document object model.
 
 ![use cases](https://github.com/michaeladionglay/Lottery/blob/main/Lottery-Helper-Use-Case-v1.png)
 
 ## Domain Model (High Level Software Design)
 
 ![domain model](https://github.com/michaeladionglay/Lottery/blob/main/lottery-domain-model-v1.png)
+
+#### Lottery Helper Main View
+* This class represent the main android execution class that references the data model to extract lottery website data structures such as Game.
+
+#### Lottery Website DOM Manager
+* This class creates and delivers Game Interface data structures that hold either unclaimed Jackpot Prizes or unclaimed Instant ticket prizes data.
+
+#### Game Interface
+* The abstracted data structure that will be delivered through the Lottery Website  DOM Manager
+
+#### Unclaimed Jackpot Prizes
+* This is the class that holds the data from the lottery Website.  This class is required for Lottery Website DOM Manager to function.
+
+#### Unclaimed Instant Ticket Prizes
+* This is the class that holds the data from the lottery Website.  This class is required for Lottery Website DOM Manager to function.
+
+
+
 
