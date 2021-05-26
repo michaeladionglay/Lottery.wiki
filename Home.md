@@ -51,7 +51,7 @@ In this section we analyze the actors use of the system.
 #### Unclaimed Instant Ticket Prizes
 * This is the class that holds the data from the lottery Website.  This class is required for Lottery Website DOM Manager to function.
 
-## Quality Attributes of the Solution
+# Quality Attributes of the Solution
 
 ### Decentralized Data Model.  
 * Allows for Users to have their application behavior and data managed directly on the user's mobile phone.  If the user wishes to clear their data history, they can do it completely from the solution since the data object model is created within the mobile application instance.
