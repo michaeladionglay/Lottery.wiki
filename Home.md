@@ -72,8 +72,9 @@ In this section we analyze the actors use of the system.
 * Data for the application is transient and in memory and does not get stored on any data store.  The data resides only in memory.
 
 # Final Acceptance Testing Results
+These section defines the final required acceptance testing that would need to pass for us to have a minimum viable product that guarantees customer satisfaction with our product.
 
-| Command | Description |
+| Test ID | Name | Pass Criteria | Test Result (Pass or Fail) | Comments|
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
