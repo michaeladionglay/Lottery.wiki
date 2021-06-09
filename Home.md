@@ -1,6 +1,9 @@
 # Welcome to the Lottery Scratch Off Helper Wiki!
 
-### On this wiki page will introduce the Project Application Architecture and the Final Acceptance Testing Results.
+### Purpose
+The purpose of this wiki page is to introduce the following key design and validation work products that will help the project team measure success.  The following artifacts declare the design and success criteria required to produce customer satisfaction.
+ * the Project Application Architecture  
+ * Final Acceptance Testing Results.
 
 ![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png)
 
