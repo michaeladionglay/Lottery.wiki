@@ -4,7 +4,7 @@
 
 ![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png)
 
-<a href="url"><img src="https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png" align="left" height="200" width="400" ></a>
 
 # Project Application Architecture
 
