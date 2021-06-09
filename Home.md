@@ -6,8 +6,6 @@ The purpose of this wiki page is to introduce the following key design and valid
 ### * Final Acceptance Testing Results
 <br>
 
-![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png)
-
 # Project Application Architecture
 
 ## Introduction
