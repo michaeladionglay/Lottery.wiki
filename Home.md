@@ -74,7 +74,7 @@ In this section we analyze the actors use of the system.
 # Final Acceptance Testing Results
 These section defines the final required acceptance testing that would need to pass for us to have a minimum viable product that guarantees customer satisfaction with our product.
 
-| Test ID | Name | Pass Criteria | Test Result (Pass or Fail) | Comments|
+| Test ID | Name & Desc | Pass Criteria | Test Result (Pass or Fail) | Comments|
 | --- | --- |--- |--- |--- |
 | git status | List all new or modified files |--- |--- |--- |
 | git diff | Show file differences that haven't been staged |--- |--- |--- |
