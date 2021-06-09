@@ -4,6 +4,7 @@
 The purpose of this wiki page is to introduce the following key design and validation work products that will help the project team measure success.  The following artifacts declare the design and success criteria required to produce customer satisfaction.
 ### * Project Application Architecture
 ### * Final Acceptance Testing Results
+<br><BR><BR>
 
 ![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png)
 
