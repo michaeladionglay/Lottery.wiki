@@ -1,8 +1,8 @@
 # Welcome to the Lottery Scratch Off Helper Wiki!
 
-### On this wiki page will introduce the Project Application Architecture and the User Acceptance Testing Strategy and Results.
+### On this wiki page will introduce the Project Application Architecture and the Final Acceptance Testing Results.
 
-![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png = 250x250)
+![](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png)
 
 # Project Application Architecture
 
@@ -69,4 +69,4 @@ In this section we analyze the actors use of the system.
 ### Transient Data - No Permanent Data
 * Data for the application is transient and in memory and does not get stored on any data store.  The data resides only in memory.
 
-# Acceptance Testing Strategy and Result.
+# Final Acceptance Testing Results.
