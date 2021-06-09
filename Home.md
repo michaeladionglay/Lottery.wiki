@@ -1,10 +1,8 @@
 # Welcome to the Lottery Scratch Off Helper Wiki!
 
-<br>
-<img src="https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png" align="left" height="600" width="330" >
-<br>
-
 ### On this wiki page will introduce the Project Application Architecture and the User Acceptance Testing Strategy and Results.
+
+![image](https://github.com/michaeladionglay/Lottery/blob/main/lottery-helper-screenshot-v1.png "Title" {width=400px height=400px})
 
 # Project Application Architecture
 
