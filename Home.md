@@ -76,5 +76,8 @@ These section defines the final required acceptance testing that would need to p
 
 | Test ID | Name: Description | Pass Criteria | Test Result (Pass or Fail) | Comments|
 | --- | --- |--- |--- |--- |
-| AT1 | UI/UX Acceptable: Is the user interface and experience easy and distinct for user.| UI objects are clear and distinct for user understanding | Pass | Clean interface with all elements being distinct and clear for the user |
-| git diff | Show file differences that haven't been staged |--- |--- |--- |
+| T1 | UI Logo: Establish an acceptable app logo when application is loading| An Acceptable Logo Is Displayed while App loads | PASS | Clean interface with all elements being distinct and clear for the user |
+| T2 | UI Acceptable: Is the user interface and experience easy and distinct for user.| UI objects are clear and distinct for user understanding | PASS | Clean interface with all elements being distinct and clear for the user |
+| T3 | Sort Games: Ensure the UI can sort games by grand prize | When Games appear, user as ability to click on a UI component to allow user to sort by grand prize | PASS | UI objects fulfilled criteria |
+| T4 | Refresh List: Ensure the Game list can be refreshed | When Games appear, user is able to drag the screen in a manner that refreshes the game list | PASS | UI objects fulfilled criteria |
+
