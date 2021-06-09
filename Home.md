@@ -72,7 +72,7 @@ In this section we analyze the actors use of the system.
 * Data for the application is transient and in memory and does not get stored on any data store.  The data resides only in memory.
 <BR><BR>
 # Final Acceptance Testing Results
-These section defines the final required acceptance testing that would need to pass for us to have a minimum viable product that guarantees customer satisfaction with our product.
+This section defines the final acceptance testing that would be required to certify that we met our customer's criteria/requirements/expectations.
 
 | Test ID | Name: Description | Pass Criteria | Test Result (Pass or Fail) | Comments|
 | --- | --- |--- |--- |--- |
