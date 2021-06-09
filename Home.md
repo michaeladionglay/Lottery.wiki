@@ -76,16 +76,16 @@ These section defines the final required acceptance testing that would need to p
 
 | Test ID | Name: Description | Pass Criteria | Test Result (Pass or Fail) | Comments|
 | --- | --- |--- |--- |--- |
-| T1 | UI Logo: Establish an acceptable app logo when application is loading| An Acceptable Logo Is Displayed while App loads | **PASS** | logo is clear and appears when app is loading |
-| T2 | UI Acceptable: Is the user interface and experience easy and distinct for user.| UI objects are clear and distinct for user understanding | **PASS** | Clean interface with all elements being distinct and clear for the user |
-| T3 | Sort Games by Grand Prize: Ensure the UI can sort games by grand prize (Top Grand)| When Games appear, user has ability to click on a UI component to allow user to sort by grand prize | **PASS** | UI objects fulfilled criteria |
-| T4 | Sort Games by Dollar Game: Ensure the UI can sort games by $1, $2, $3, $5, $10, $20+ Games| When Games list appear, user has ability to click on a UI component to allow user to sort by $1, $2, $3, $5, $10, $20+ Games| **PASS** | UI objects fulfilled criteria |
-| T5 | Sort By All Games: Ensure the Game list can be sorted to All games | When Games list is sorted by grand prize or dollar game it can be sorted to all games again | **PASS** | UI objects fulfilled criteria |
-| T6 | Refresh List: Ensure the Game list can be refreshed | When Games appear, user is able to drag the screen down in a manner that refreshes the game list | **PASS** | UI drag down motion fulfilled criteria |
-| T7 | UI Performance: Ensure the Game list loads under 4 seconds | Game List loads under 4 seconds | **PASS** | List loads fast |
-| T8 | UI Game Details: Ensure the Game list detail page loads with information concerning Prize Amount, games printed and unclaimed.  | Game List detail page loads with needed data| **PASS** | game details data loaded correctly|
-| T9 | Back Button: Back button that loads android home from main app page | Back button on app home page brings you back to android home  screen| **PASS** | Back button worked|
-| T10 | Game Detail Back Button: Game Detail Back button that loads main app page | Game Detail Back button on game detail screen brings you back to lottery app main screen| **PASS** | Back button worked|
+| T1 | **UI Logo**: Establish an acceptable app logo when application is loading| An Acceptable Logo Is Displayed while App loads | **PASS** | logo is clear and appears when app is loading |
+| T2 | **UI Acceptable**: Is the user interface and experience easy and distinct for user.| UI objects are clear and distinct for user understanding | **PASS** | Clean interface with all elements being distinct and clear for the user |
+| T3 | **Sort Games by Grand Prize**: Ensure the UI can sort games by grand prize (Top Grand)| When Games appear, user has ability to click on a UI component to allow user to sort by grand prize | **PASS** | UI objects fulfilled criteria |
+| T4 | **Sort Games by Dollar Game**: Ensure the UI can sort games by $1, $2, $3, $5, $10, $20+ Games| When Games list appear, user has ability to click on a UI component to allow user to sort by $1, $2, $3, $5, $10, $20+ Games| **PASS** | UI objects fulfilled criteria |
+| T5 | **Sort By All Games**: Ensure the Game list can be sorted to All games | When Games list is sorted by grand prize or dollar game it can be sorted to all games again | **PASS** | UI objects fulfilled criteria |
+| T6 | **Refresh List**: Ensure the Game list can be refreshed | When Games appear, user is able to drag the screen down in a manner that refreshes the game list | **PASS** | UI drag down motion fulfilled criteria |
+| T7 | **UI Performance**: Ensure the Game list loads under 4 seconds | Game List loads under 4 seconds | **PASS** | List loads fast |
+| T8 | **UI Game Details**: Ensure the Game list detail page loads with information concerning Prize Amount, games printed and unclaimed.  | Game List detail page loads with needed data| **PASS** | game details data loaded correctly|
+| T9 | **Back Button**: Back button that loads android home from main app page | Back button on app home page brings you back to android home  screen| **PASS** | Back button worked|
+| T10 | **Game Detail Back Button**: Game Detail Back button that loads main app page | Game Detail Back button on game detail screen brings you back to lottery app main screen| **PASS** | Back button worked|
 
 
 
