@@ -41,7 +41,7 @@ In this section we analyze the actors use of the system.
 
 
 ## Domain Model (High Level Software Design)
-The purpose to this domain model is to design a data structure to hold the game lottery web site information in a manner that the MainActivity class can process and filter the data in response to product owner requirements.  This domain model does not hold the entire design of the application since it was specifically created to help solve the problem packaging and processing the lottery data for the app.
+The purpose to this domain model is to design a data structure to hold the game lottery web site information in a manner that the MainActivity class can process and filter the data in response to product owner requirements.  This domain model does not hold the entire design of the application since it was specifically created to help solve the problem of packaging and processing the lottery data for the app.
 
 ![domain model](https://github.com/michaeladionglay/Lottery/blob/main/lottery-domain-model-v1.png)
 
