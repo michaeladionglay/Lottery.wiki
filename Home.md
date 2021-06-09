@@ -1,4 +1,8 @@
-# Welcome to the Lottery Scratch Off Helper Wiki Application Architecture!
+# Welcome to the Lottery Scratch Off Helper Wiki!
+
+On this wiki page will introduce the Project Application Architecture and the User Acceptance Testing Strategy and Results.
+
+# Project Application Architecture
 
 ## Introduction
 We have decided to create an android mobile application that helps empower the lottery players in illinois to understand the odds they are playing with each of their lottery positions.
@@ -62,3 +66,5 @@ In this section we analyze the actors use of the system.
 
 ### Transient Data - No Permanent Data
 * Data for the application is transient and in memory and does not get stored on any data store.  The data resides only in memory.
+
+# User Acceptance Testing Strategy and Result.
